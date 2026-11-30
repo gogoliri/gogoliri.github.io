@@ -84,10 +84,14 @@ def test_print_rules():
     assert ".site-nav" in print_block and 'a[href^="/papers/"]' in print_block
 
 
-def test_blog_empty_and_silent(site):
+def test_blog_lists_every_post_and_nothing_else(site):
     main = soup(page_path(site, "/blog/")).main
-    assert main.select("section#posts ul.rows > li") == []
-    assert " ".join(main.get_text().split()) == "Blog"
+    items = main.select("section#posts ul.rows > li")
+    assert len(items) == len(list((REPO / "_posts").glob("*.md")))
+    for li in items:
+        assert li.find("a")["href"].startswith("/blog/")
+    rows = " ".join(" ".join(li.get_text().split()) for li in items)
+    assert " ".join(main.get_text().split()) == f"Blog {rows}".strip()
 
 
 def test_config_timezone():  # Review Focus 1

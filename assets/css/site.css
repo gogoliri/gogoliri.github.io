@@ -153,6 +153,7 @@ main{ max-width:var(--measure); }
 
 /* Running prose is justified; hyphenation keeps the rivers out. */
 .prose p,
+.prose li,
 .entry ul li,
 .std .venue,
 #news .val{
@@ -347,6 +348,9 @@ main{ max-width:var(--measure); }
 }
 .post > header{ margin-bottom:var(--sp-3); }
 .post .when{ margin:0; }
+.prose ol,
+.prose ul{ margin:0 0 var(--sp-2); padding-left:var(--gutter); }
+.prose li + li{ margin-top:var(--sp-1); }
 
 /* ---------- wider viewports ---------- */
 

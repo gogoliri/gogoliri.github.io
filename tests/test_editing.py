@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-from helpers import build, copy_repo, page_path, soup
+from helpers import REPO, build, copy_repo, page_path, soup
 
 SENTINELS = {  # file: (yaml snippet appended, marker, section id, page)
     "news.yml": ('- date: "Jan 2099"\n  text: "SENTINEL-news"\n', "SENTINEL-news", "news", "/"),
@@ -102,9 +102,9 @@ def test_new_paper_file_renders_everywhere(edited_site):
 
 def test_new_post_renders(edited_site):
     items = soup(page_path(edited_site, "/blog/")).select("section#posts ul.rows > li")
-    assert len(items) == 1
-    link = items[0].find("a")
-    assert (link["href"], link.text) == ("/blog/sentinel-post/", "SENTINEL post")
+    links = [(li.find("a")["href"], li.find("a").text) for li in items]
+    assert ("/blog/sentinel-post/", "SENTINEL post") in links
+    assert len(links) == len(list((REPO / "_posts").glob("*.md"))) + 1
 
     post = soup(page_path(edited_site, "/blog/sentinel-post/"))
     assert [a.text for a in post.select("nav.site-nav a") if a.get("aria-current") == "page"] == ["Blog"]
