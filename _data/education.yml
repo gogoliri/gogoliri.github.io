@@ -1,9 +1,10 @@
 # CV › Education. Newest first. Bullets may contain HTML; `links` are outlined chips.
-- title: Ph.D.
+- title: Ph.D., Computing and Electrical Engineering
   when: Feb 2027 &ndash; present
   org: Tampere University &amp; ELLIS Institute Finland
   bullets:
-    - 'Supervisor: Assistant Professor Hao Dong, Multimodal Intelligence Lab.'
+    - 'Topics: Multimodal Learning, Representation Learning, and Physical AI.'
+    - 'Supervisor: Assistant Professor <strong>Hao Dong</strong>, Multimodal Intelligence Lab.'
 
 - title: M.Sc., Computing Sciences
   when: Aug 2023 &ndash; Dec 2025

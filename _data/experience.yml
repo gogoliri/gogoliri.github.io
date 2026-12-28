@@ -12,7 +12,7 @@
 
 - title: Research Intern
   when: Jul 2025 &ndash; Jul 2026
-  org: Visual AI System Research team, Nokia Technologies &amp; Aalto University, Finland
+  org: Visual AI System Research team, Nokia &amp; Aalto University, Finland
   bullets:
     - Super-resolution as post filter for Versatile Video Coding.
     - Low-rank adaptation for model finetuning.
@@ -27,7 +27,7 @@
 
 - title: Research Assistant
   when: Nov 2023 &ndash; Feb 2024
-  org: Video Coding for Machines project, Nokia Technologies &amp; Tampere University, Finland
+  org: Video Coding for Machines project, Nokia &amp; Tampere University, Finland
   bullets:
     - 'Defined the semantic-segmentation evaluation methodology for Video Coding for Machines (Detectron2 and Mask2Former as task networks), adopted into the MPEG Common Test Conditions used to develop the standard (<a href="/#std-1">S1</a>) and published as <a href="/#pub-2">publication&nbsp;2</a>.'
     - Evaluated the VCM standard on object detection and tracking using the TVD and SFU-HW datasets.

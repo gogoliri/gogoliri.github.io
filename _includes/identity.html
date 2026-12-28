@@ -6,7 +6,7 @@
     {%- if p.origin %}
     <p class="origin">{{ p.origin }}</p>
     {%- endif %}
-    <p class="role">{{ p.role }}</p>
+    <p class="role">{{ p.role | join: "<br>" }}</p>
     <p class="place">{{ p.place }}</p>
 
     <ul class="contact" role="list">

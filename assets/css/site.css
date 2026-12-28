@@ -380,6 +380,14 @@ main{ max-width:var(--measure); }
   .toc a{ line-height:1.45; }
 }
 
+/* Room for the rail's longest role line on one line. */
+@media (min-width:72em){
+  .page{
+    max-width:64rem;
+    grid-template-columns:minmax(0,21rem) minmax(0,var(--measure));
+  }
+}
+
 /* Sticky only when the rail genuinely fits, and bounded so it can never
    strand its own links off-screen on a short laptop display. */
 @media (min-width:60em) and (min-height:46em){
