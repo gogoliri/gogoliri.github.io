@@ -1,6 +1,10 @@
 # CV › Experience. Newest first. Bullets may contain HTML.
+- title: Doctoral Researcher
+  when: Feb 2027 &ndash; present
+  org: Multimodal Intelligence Lab, ELLIS Institute Finland &amp; Tampere University, Finland
+
 - title: Research Intern
-  when: Jul 2026 &ndash; present
+  when: Jul 2026 &ndash; Dec 2026
   org: Trustworthy and Adversarial Computing Lab, Aalto University, Finland
   bullets:
     - 'Adversarial examples for cyber-physical vision systems: attacks realized in the physical world (printed patches, modified objects, AR/VR) rather than purely digital perturbations.'
