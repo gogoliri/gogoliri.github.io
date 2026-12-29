@@ -21,13 +21,13 @@ h1,h2,h3{ text-wrap:balance; }
 p{ text-wrap:pretty; }
 
 a{
-  color:var(--accent-deep);
-  text-decoration-color:rgba(75,111,68,.55);
+  color:var(--link);
+  text-decoration-color:rgba(27,122,51,.6);
   text-decoration-thickness:.06em;
   text-underline-offset:.17em;
   transition:color .15s ease, text-decoration-color .15s ease;
 }
-a:hover{ color:var(--accent); text-decoration-color:currentColor; }
+a:hover{ color:var(--accent-deep); text-decoration-color:currentColor; }
 
 :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
 

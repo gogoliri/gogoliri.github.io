@@ -11,7 +11,8 @@
   --ink-soft:    #2E3A29;              /*                           10.4:1 */
   --muted:       #5C6455;              /*                            5.4:1 */
   --accent:      #4B6F44;              /* Green Satin                5.0:1 */
-  --accent-deep: #3A5735;              /* links                      7.1:1 */
+  --accent-deep: #3A5735;              /* role, notes, chips         7.1:1 */
+  --link:        #1B7A33;              /* text links                 4.7:1 */
   --edge:        rgba(75,111,68,.75);  /* component borders          3.1:1 */
   --rule:        rgba(30,42,26,.16);
   --rule-soft:   rgba(30,42,26,.09);
