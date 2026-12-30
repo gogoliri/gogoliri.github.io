@@ -10,8 +10,8 @@ place: Finland
 # Each clause stays on one line, so a narrow rail breaks after the comma.
 origin: '<span class="clause">Born in Vietnam <img class="flag" src="/assets/img/flag-vn.svg" alt="" width="30" height="20">,</span> <span class="clause">trained in Finland <img class="flag" src="/assets/img/flag-fi.svg" alt="" width="18" height="11"></span>'
 email: khoa.a.phamdinh@gmail.com
-description: "Khoa Pham-Dinh — doctoral researcher at the Multimodal Intelligence Lab, ELLIS Institute Finland and Tampere University. Multimodal learning, representation learning, and embodied AI."
-og_description: "Doctoral researcher at the Multimodal Intelligence Lab, ELLIS Institute Finland and Tampere University. Multimodal learning, representation learning, and embodied AI."
+description: "Khoa Pham-Dinh — doctoral researcher at the Multimodal Intelligence Lab, ELLIS Institute Finland and Tampere University. Embodied AI, foundation models, multimodal learning, and representation learning."
+og_description: "Doctoral researcher at the Multimodal Intelligence Lab, ELLIS Institute Finland and Tampere University. Embodied AI, foundation models, multimodal learning, and representation learning."
 contact:
   - label: khoa.a.phamdinh@gmail.com
     url: mailto:khoa.a.phamdinh@gmail.com
